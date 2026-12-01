@@ -1443,7 +1443,7 @@
             "floor_temperature": {
                 "name": "Bodentemperatur"
             }
-    },
+        },
         "switch": {
             "timer": {
                 "name": "Timer"
